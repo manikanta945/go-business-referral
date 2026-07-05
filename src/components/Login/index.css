@@ -1,0 +1,34 @@
+.login-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100vh;
+    justify-content: center;
+    background-color: lightblue;
+}
+.login-button{
+    background-color:blue;
+    width: 70%;
+    color:white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.login-form{
+    background-color:white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    
+}
+.headGo{
+    color:blue;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+.error-text {
+    color: red;
+    margin-top: 12px;
+}
