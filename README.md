@@ -1,45 +1,54 @@
-# Go Business — Referral Dashboard
+# GO Business Referral Dashboard
 
-A React + Vite app implementing the Referral Dashboard assessment: authentication,
-a protected dashboard with overview metrics, service summary, referral link/code
-sharing, a searchable/sortable/paginated referrals table, and a referral detail page.
+A React + Vite dashboard for managing and viewing business referrals.
 
-## Getting started
+## Features
+- User login flow
+- Protected routes
+- Referral dashboard with referral cards
+- Referral detail view
+- Responsive UI
 
+## Tech Stack
+- React
+- Vite
+- React Router DOM
+- CSS
+
+## Getting Started
+
+### 1. Install dependencies
 ```bash
 npm install
+```
+
+### 2. Run the development server
+```bash
 npm run dev
 ```
 
-Build for production:
+Then open the local URL shown in the terminal, usually:
+```text
+http://localhost:5173
+```
 
+## Build for Production
 ```bash
 npm run build
 ```
 
-## Test credentials
-
+## Project Structure
+```text
+go-business/
+  src/
+    components/
+      Login/
+      ReferralDashboard/
+      ReferralDetail/
+      ProtectedRoute/
+      NotFound/
 ```
-Email:    admin@example.com
-Password: admin123
-```
 
-## Routes
-
-| Route                  | Type      | Notes                                   |
-|------------------------|-----------|------------------------------------------|
-| `/login`               | Public    | Redirects to `/` if already authenticated |
-| `/`                    | Protected | Referral Dashboard                        |
-| `/referral/:id`        | Protected | Referral detail view                      |
-| `/dashboard/referrals` | Optional  | Same dashboard                            |
-| `*`                    | Public    | 404 Not Found                             |
-
-## Tech notes
-
-- `App.jsx` wraps `<Routes>` in `<BrowserRouter>`; `main.jsx` renders only `<App />`.
-- Auth token is stored in the `jwt_token` cookie via `js-cookie` and sent as
-  `Authorization: Bearer <token>` on referrals requests.
-- `ProtectedRoute` checks for the `jwt_token` cookie and redirects to `/login`
-  when it's missing.
-- Search and sort changes trigger new API calls; pagination (10 rows/page) is
-  handled entirely client-side over the returned array.
+## Notes
+- The app uses client-side routing and protected pages.
+- Update the authentication logic and referral data as needed for your use case.
